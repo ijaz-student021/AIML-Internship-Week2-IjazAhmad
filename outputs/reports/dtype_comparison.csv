@@ -1,0 +1,13 @@
+Column,Old_Dtype,New_Dtype
+PassengerId,int64,int64
+Survived,int64,category
+Pclass,int64,category
+Name,str,str
+Sex,str,category
+Age,float64,float64
+SibSp,int64,int64
+Parch,int64,int64
+Ticket,str,str
+Fare,float64,float64
+Cabin,str,str
+Embarked,str,category

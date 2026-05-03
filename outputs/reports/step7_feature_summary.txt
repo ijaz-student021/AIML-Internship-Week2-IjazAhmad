@@ -1,0 +1,44 @@
+
+Title:
+title
+Mr        517
+Miss      182
+Mrs       125
+Master     40
+Rare       27
+Name: count, dtype: int64
+
+Age Group:
+age_group
+Adult     752
+Child      68
+Teen       45
+Senior     26
+Name: count, dtype: int64
+
+Deck:
+deck
+Unknown    687
+C           59
+B           47
+D           33
+E           32
+A           15
+F           13
+G            4
+T            1
+Name: count, dtype: int64
+
+Fare Bin:
+fare_bin
+Medium    224
+Low       223
+High      222
+VHigh     222
+Name: count, dtype: int64
+
+Is Alone:
+is_alone
+1    537
+0    354
+Name: count, dtype: int64

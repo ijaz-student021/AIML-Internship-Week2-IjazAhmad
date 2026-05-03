@@ -1,0 +1,43 @@
+
+Survival Analysis:
+
+Pclass:
+Pclass
+1    0.630
+2    0.473
+3    0.242
+Name: Survived, dtype: float64
+
+Sex:
+Sex
+female    0.742
+male      0.189
+Name: Survived, dtype: float64
+
+Pclass + Sex:
+Sex     female   male
+Pclass               
+1        0.968  0.369
+2        0.921  0.157
+3        0.500  0.135
+
+Age Group:
+age_group
+Adult     0.364
+Child     0.574
+Senior    0.269
+Teen      0.489
+Name: Survived, dtype: float64
+
+Is Alone:
+is_alone
+0    0.506
+1    0.304
+Name: Survived, dtype: float64
+
+Embarked:
+Embarked
+C    0.554
+Q    0.390
+S    0.339
+Name: Survived, dtype: float64

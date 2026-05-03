@@ -1,0 +1,10 @@
+
+Outlier Treatment Summary:
+
+Fare:
+- Outliers detected: 116
+- Treatment: Capped at 99th percentile
+
+Age:
+- Outliers detected: 33
+- Treatment: No action taken

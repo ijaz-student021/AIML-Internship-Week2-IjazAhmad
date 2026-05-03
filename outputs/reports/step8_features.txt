@@ -1,0 +1,19 @@
+ML Features:
+Pclass
+Age
+Fare
+SibSp
+Parch
+family_size
+is_alone
+fare_per_person
+sex_encoded
+age_group_encoded
+fare_bin_encoded
+Embarked_C
+Embarked_Q
+Embarked_S
+title_Master
+title_Miss
+title_Mrs
+title_Rare

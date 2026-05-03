@@ -1,0 +1,2 @@
+Total columns after encoding: 30
+Columns added: 18

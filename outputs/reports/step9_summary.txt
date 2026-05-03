@@ -1,0 +1,21 @@
+
+Step 9 Summary
+
+Continuous columns scaled: ['Age', 'Fare', 'fare_per_person', 'family_size']
+
+Before scaling:
+                 mean_before  std_before
+Age                29.112424   13.304424
+Fare               31.224767   42.524125
+fare_per_person    19.161062   28.386818
+family_size         1.904602    1.613459
+
+After scaling:
+                   mean_after  std_after
+Age              2.153160e-16   1.000562
+Fare            -5.582266e-17   1.000562
+fare_per_person  1.993666e-17   1.000562
+family_size     -2.392400e-17   1.000562
+
+Final dataset shape: (891, 27)
+Missing values in final_df: 687

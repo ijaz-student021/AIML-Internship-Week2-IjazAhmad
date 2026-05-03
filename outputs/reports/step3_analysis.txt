@@ -1,0 +1,29 @@
+
+**STEP 3 Missing values Analysis**
+
+Top 3 Columns with Most Missing Values:
+          Missing_Count  Missing_Percentage
+Cabin               687           77.104377
+Age                 177           19.865320
+Embarked              2            0.224467
+
+Analysis:
+
+1. Cabin:
+- Reason: Many passengers did not have assigned cabins, especially lower-class travelers.
+- Strategy: Drop column or create binary feature (has_cabin).
+
+2. Age:
+- Reason: Age information was not recorded for all passengers.
+- Strategy: Fill using median or group-based median.
+
+3. Embarked:
+- Reason: A few boarding records were missing.
+- Strategy: Fill using mode.
+
+Decision:
+- Drop Cabin column due to excessive missing values (~77%).
+
+Risk:
+- Dropping removes potentially useful information.
+- Filling may introduce bias if distribution is not accurate.

@@ -1,0 +1,13 @@
+
+NumPy Analysis Summary:
+
+Survivors:
+Age = -0.07548645223909459
+Fare = 0.3458985036383721
+
+Non-Survivors:
+Age = 0.047024347296485504
+Fare = -0.21547775636488764
+
+Fare Difference:
+0.5613762600032597

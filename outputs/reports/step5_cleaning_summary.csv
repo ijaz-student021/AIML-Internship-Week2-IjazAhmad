@@ -1,0 +1,4 @@
+Column,Missing_Before,Strategy
+Age,177,Group Median (Pclass + Sex)
+Embarked,2,Mode
+Cabin,687,Binary Feature + Drop

@@ -1,0 +1,14 @@
+
+STEP 6 — OUTLIER ANALYSIS
+
+Fare:
+IQR = 23.0896
+Lower Bound = -26.724
+Upper Bound = 65.6344
+Outliers = 116
+
+Age:
+IQR = 14.5
+Lower Bound = -0.25
+Upper Bound = 57.75
+Outliers = 33

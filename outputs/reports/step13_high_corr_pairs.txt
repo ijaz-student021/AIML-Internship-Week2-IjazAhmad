@@ -1,0 +1,5 @@
+('SibSp', 'family_size', np.float64(0.891))
+('Parch', 'family_size', np.float64(0.783))
+('Fare', 'fare_per_person', np.float64(0.803))
+('class_avg_fare', 'has_cabin', np.float64(0.791))
+('class_avg_fare', 'class_survival_rate', np.float64(0.89))
